@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Caserne 1</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Camion</th>
+          <th>Requête</th>
+          <th>Date</th>
+          <th class="done">Terminer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>104</td>
+          <td>Vidange</td>
+          <td>18 déc. 2026</td>
+          <td class="done"><button type="button" class="done">X</button></td>
+        </tr>
+        <tr>
+          <td>217</td>
+          <td>Réparation freins</td>
+          <td>19 déc. 2026</td>
+          <td class="done"><button type="button" class="done">X</button></td>
+        </tr>
+        <tr>
+          <td>083</td>
+          <td>Contrôle technique</td>
+          <td>20 déc. 2026</td>
+          <td class="done"><button type="button" class="done">X</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <form id="nouvelle-requete" class="request-form">
+      <h2>Nouvelle requête</h2>
+      <label>
+        Camion
+        <input type="text" name="camion" placeholder="Numéro du camion" required>
+      </label>
+      <label>
+        Requête
+        <input type="text" name="requete" placeholder="Problème du camion" required>
+      </label>
+      <label>
+        Date
+        <input type="date" name="date" required>
+      </label>
+      <button type="submit">Ajouter au tableau</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
